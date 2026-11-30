@@ -51,6 +51,30 @@
             },
             {
                 "name": "strg/spunq3",
+                "version": "dev-feature/INTINF-14997-error-log-fixes",
+                "version_normalized": "dev-feature/INTINF-14997-error-log-fixes",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:strg-at/spunq3.git",
+                    "reference": "2fe537a2445f9b722b22d81c571011da47cc0f5b"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/strg-at/spunq3/zipball/2fe537a2445f9b722b22d81c571011da47cc0f5b",
+                    "reference": "2fe537a2445f9b722b22d81c571011da47cc0f5b",
+                    "shasum": ""
+                },
+                "time": "2026-11-30T12:55:52+00:00",
+                "type": "spunq3-core",
+                "support": {
+                    "source": "https://github.com/strg-at/spunq3/tree/feature/INTINF-14997-error-log-fixes",
+                    "issues": "https://github.com/strg-at/spunq3/issues"
+                },
+                "published-time": "2026-11-30T13:36:54+00:00",
+                "uid": 75
+            },
+            {
+                "name": "strg/spunq3",
                 "version": "dev-feature/OEAMTC-1773-php-8.5-upgrade",
                 "version_normalized": "dev-feature/OEAMTC-1773-php-8.5-upgrade",
                 "source": {
@@ -71,7 +95,7 @@
                     "issues": "https://github.com/strg-at/spunq3/issues"
                 },
                 "published-time": "2026-11-16T06:58:32+00:00",
-                "uid": 75
+                "uid": 76
             },
             {
                 "name": "strg/spunq3",
@@ -95,7 +119,7 @@
                     "issues": "https://github.com/strg-at/spunq3/issues"
                 },
                 "published-time": "2026-11-16T06:58:32+00:00",
-                "uid": 76
+                "uid": 77
             },
             {
                 "name": "strg/spunq3",
@@ -119,7 +143,7 @@
                     "issues": "https://github.com/strg-at/spunq3/issues"
                 },
                 "published-time": "2026-11-16T06:58:32+00:00",
-                "uid": 77
+                "uid": 78
             },
             {
                 "name": "strg/spunq3",
@@ -143,7 +167,7 @@
                     "issues": "https://github.com/strg-at/spunq3/issues"
                 },
                 "published-time": "2026-11-16T06:58:32+00:00",
-                "uid": 78
+                "uid": 79
             },
             {
                 "name": "strg/spunq3",
@@ -167,7 +191,7 @@
                     "issues": "https://github.com/strg-at/spunq3/issues"
                 },
                 "published-time": "2026-11-16T06:58:32+00:00",
-                "uid": 79
+                "uid": 80
             },
             {
                 "name": "strg/spunq3",
@@ -191,7 +215,7 @@
                     "issues": "https://github.com/strg-at/spunq3/issues"
                 },
                 "published-time": "2026-11-16T06:58:32+00:00",
-                "uid": 80
+                "uid": 81
             },
             {
                 "name": "strg/spunq3",
@@ -215,7 +239,7 @@
                     "issues": "https://github.com/strg-at/spunq3/issues"
                 },
                 "published-time": "2026-11-16T06:58:32+00:00",
-                "uid": 81
+                "uid": 82
             },
             {
                 "name": "strg/spunq3",
@@ -240,7 +264,7 @@
                     "issues": "https://github.com/strg-at/spunq3/issues"
                 },
                 "published-time": "2026-11-16T06:58:32+00:00",
-                "uid": 82
+                "uid": 83
             },
             {
                 "name": "strg/spunq3",
@@ -264,7 +288,7 @@
                     "issues": "https://github.com/strg-at/spunq3/issues"
                 },
                 "published-time": "2026-11-16T06:58:32+00:00",
-                "uid": 83
+                "uid": 84
             },
             {
                 "name": "strg/spunq3",
@@ -288,7 +312,7 @@
                     "issues": "https://github.com/strg-at/spunq3/issues"
                 },
                 "published-time": "2026-11-16T06:58:32+00:00",
-                "uid": 84
+                "uid": 85
             },
             {
                 "name": "strg/spunq3",
@@ -312,7 +336,7 @@
                     "issues": "https://github.com/strg-at/spunq3/issues"
                 },
                 "published-time": "2026-11-16T06:58:32+00:00",
-                "uid": 85
+                "uid": 86
             },
             {
                 "name": "strg/spunq3",
@@ -336,7 +360,7 @@
                     "issues": "https://github.com/strg-at/spunq3/issues"
                 },
                 "published-time": "2026-11-16T06:58:32+00:00",
-                "uid": 86
+                "uid": 87
             }
         ]
     }

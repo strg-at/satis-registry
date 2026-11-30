@@ -6,120 +6,120 @@
             "sha256": "11b2ddd1b1744d869555f9b570b58dca88703ad22d8c03bf3b6d5ee8a0e7d71d"
         },
         "strg/spunq3": {
-            "sha256": "c5938f4cf6fd3105620b62d6e555b20a3f4f4650f6034e09b9f2a8ed1f237930"
+            "sha256": "3dc81a139faeec495cf717f80442a5a066b8d7c842ced7e6f6c7602c40609aab"
         },
         "strg/spunq3-ckeditor": {
-            "sha256": "9e74686fbba5f60a63141dbb86dd807c098bedf8c8b6060e4dd55cb4925f02fa"
+            "sha256": "035f1531ecfcca3b0dbb3f91a875e9ba0c9899f3fd268d2eb2716197ca6c1544"
         },
         "strg/spunq3-comment": {
-            "sha256": "9e0c2a96e2574bb62c7f68bfc71b146549ada61a2c2d640154c7c8368db07e2b"
+            "sha256": "f1c47d2005b9212bf276f2e3f9c76b097ea4227e4d0c7afb8207cf4fad0ed112"
         },
         "strg/spunq3-compressors": {
-            "sha256": "a68e33909335554b166a4533d37af446a015cec47b52fd44f2097b2e166f10b9"
+            "sha256": "d007916fa433d8d083c02fcff11d90f933e6e1448d54fa912b8b91b68cf4863f"
         },
         "strg/spunq3-contentobject": {
-            "sha256": "74f41155aa8633ed5b5ef244b513a5f92fc086d4012dc2040b76ce76e0cbb29e"
+            "sha256": "44d94d6b2e1f5a5b044aee2657e396d3a2bc16ce0ee42c6e5e3812bc52a9f93b"
         },
         "strg/spunq3-cron": {
-            "sha256": "b1c270e8714064d5849ac2a23c3332d241e8d198665347e8a6bd1f6ad3f452b6"
+            "sha256": "5af12f3cb979fd12c1e17f79a333a8d5cc975af211af4670e35742f7c7fe5808"
         },
         "strg/spunq3-csv": {
-            "sha256": "3b53af0ad3aa87046228511d24243a3f6ac9f9a465810369a7f1c1826f455906"
+            "sha256": "9f519daa658a84ed8aa2d91dd384f0a32051c6d799efd456b3d5bc51ceb73967"
         },
         "strg/spunq3-db": {
-            "sha256": "d90176c6119ec7928f2cb67a94a0f2402cfd73ebafe3325cf011ff49ccb25435"
+            "sha256": "56795494ba3b02c852d8a77309a1cee9aa4467ebb0e2d6cf5b03ac42b5900734"
         },
         "strg/spunq3-dbcache": {
-            "sha256": "95ba6b00c4ad9248874241273b547717ed6d263bf815b0ceb13edd11d76be809"
+            "sha256": "0f11d6a1b5d661dafebace05f425ce5e3542cbfb607d4e5d2873701701b1b347"
         },
         "strg/spunq3-ftp": {
-            "sha256": "18a74bd435bd60dcca26d1a3694d81b530cecbb6a1a25f2b8c05836e0cc69ba6"
+            "sha256": "c274ccc0e9a1e0503d2a28b9ea7304c4ecd88c3c8634a5ee0b6b2b0fc90942aa"
         },
         "strg/spunq3-geoservice": {
-            "sha256": "d45163a2382517e1fab0f7ff5c7ff4a672c657d6c3baad9787aee5313abf43a9"
+            "sha256": "de0135312693752d6002b906d43879a13014a015a86a200dbc150170d1704b87"
         },
         "strg/spunq3-help": {
-            "sha256": "cb4d5ff8f81b64cc6e79985d521e18a837d1f763d31225ddd8a1f41f3a3b4aea"
+            "sha256": "e9da74a6d03ea48768327204a869417a738810499107b04ba9b2cbdacb924509"
         },
         "strg/spunq3-jira": {
-            "sha256": "4b832cbaa393b7a08879e3e39eede8a83bf486e0170584220ecb3a6420eb200e"
+            "sha256": "96ba014efde3179a5caf71bc4d81846778fc824347d53084cb29b9c72b4e70c7"
         },
         "strg/spunq3-jquery": {
-            "sha256": "dd0745f1a9935ea4f5e8a878dd9d074da5db8cf439c50d9470d9f3304d7fc8a6"
+            "sha256": "0c90237a0413e796a90e3c5a6cfbf1e6bf14765bc89d97c544c94c5947a085c5"
         },
         "strg/spunq3-jslib": {
-            "sha256": "7d8fcd48500b841798d4c7679e491d9c0978414647b84e0d2731147aa2020c0b"
+            "sha256": "84bd97bff4697c35d6a7eb9fded0b9eacb9663b28f8c576ac8b1571a3d70e626"
         },
         "strg/spunq3-locking": {
-            "sha256": "f1ba0b7c9576dbfeac6194f1fdad1f93ed28852d3397a201b3c281fda5b4c930"
+            "sha256": "ea90c10fded4efae2fdf13081c58cf60eb554cbfa15ef36b626bb8988ad1b6b1"
         },
         "strg/spunq3-lucene": {
-            "sha256": "2498afb755b8c8194e178e271ca4a5c823f5ca026ed2ba149a9bd785773b4f47"
+            "sha256": "1248cb38bbb1ceca2a72e7eb63f116e1d0652e91422f0de30313689421888ecb"
         },
         "strg/spunq3-magic-methods": {
-            "sha256": "44b8b88de0dc7c9122a04559bbe544754a004d56917b8d7df983ff3cba6d2e5b"
+            "sha256": "69967c00f8f0d80d65e2ce1218a7de6e78a638d5288ddb4b03fcb75b0ca5aae9"
         },
         "strg/spunq3-mail": {
-            "sha256": "b3466f620db2e04633cabc4223774f435b631cf9df04af77de6adb403e87840e"
+            "sha256": "bb02df96c17920641a50803ba7541743d342a4505031a5f81515c24658dd1c8b"
         },
         "strg/spunq3-mail-hg": {
-            "sha256": "e7776b5a8baba99ba0824850c441998f718c91478ce3719da0c66a8784a204ef"
+            "sha256": "0956892b8111a2243d5b3c876fb4caf7fbe5c4b5dc18fc2492930a7898c126ac"
         },
         "strg/spunq3-media": {
-            "sha256": "7bb4c908bad37f8f136cfafcbd9a05fb89c25ceb8a07fada6c9de30f5eb20b93"
+            "sha256": "f11b3f7de13fe0265f3a2bb7d816a1bfff644ce51cae823088815cf3f835cc81"
         },
         "strg/spunq3-networking": {
-            "sha256": "b9ffe7cfe1066ecb08b3c37078cbd47a3bb9aaf5bebeb05cc4df45c2898a1815"
+            "sha256": "c3335df4515a1062639b27aa61c1c7862e1d11b727b529ebe37e58a08ef665bb"
         },
         "strg/spunq3-opauth": {
-            "sha256": "a21f9f241f7819cf27c44b2e77d0704ef1d33a37f7534af1f086e4d796308b80"
+            "sha256": "2e6b60742ff270275f3f5991fa27318c04cf942a716fdc6eb6b35f1d9d284d47"
         },
         "strg/spunq3-poll": {
-            "sha256": "e6191c074bd97513aa32e582c82cf44e561015155cd634ad7d0a4678d13dba37"
+            "sha256": "0383a1d0cefa58fe9a69912c7b188e55f7726ae6574a14224566847b0ac389ff"
         },
         "strg/spunq3-random": {
-            "sha256": "5be2c8f8cd0302944506d58d824e6d82232ab27a1cc59b64c451b969d2237e1e"
+            "sha256": "33d6a845e64a94a042f922e63c42ba0f6c9390dbaa7e02e1b891ca0a58414bd1"
         },
         "strg/spunq3-rating": {
-            "sha256": "a571acff24ec5dafc5a869c256b5c57af32efbb8a17e86f01a96f444a85c1561"
+            "sha256": "7432a26ab6d9789c22c11db401b3889684a7f153bb80fa8449310fc2aa752677"
         },
         "strg/spunq3-rss": {
-            "sha256": "b25cc52bb55841a75ffd9dce13543bd90487306c3c99752bcc597134002ab50e"
+            "sha256": "0d5a503fbc65630b81deeae381bcbd41bb757acd4ece5da67419cab66eea95cb"
         },
         "strg/spunq3-sass": {
-            "sha256": "e2c10a02ab3dd5dffb10652df221fa8085bafdfcfbbfce4208fcd60b46586e49"
+            "sha256": "f7e8b349ed0d6b2d2d108b79904c58bd3a7a420bb1beb9aa4c02f737faf4175c"
         },
         "strg/spunq3-search-svn": {
-            "sha256": "288878b149a9ab23128c302c5295a6a4f6fa0fffce23d75a6d6fc79217cd5eaa"
+            "sha256": "e8b668b384064a0b38b3b8222dbb49d80de581ceaaa90f90a951abc666540ef2"
         },
         "strg/spunq3-spunqfs": {
-            "sha256": "f1696989acb033f4ed50e12ce5b6ff40968fa24c288507c3341f46739a04ebe5"
+            "sha256": "9d94de1615ce5db4a54f873fe0d00009c482c4ba70b749cebae3d7f561da5aa0"
         },
         "strg/spunq3-tagging": {
-            "sha256": "ef3933eb3890da0802e90bc984e49f44af641e0fa01a02d9dca7685e829801d9"
+            "sha256": "aad1c360fedc64452a3eba1e763c5a9146fef41db0bfea1fd48e55931171b660"
         },
         "strg/spunq3-temporalaccess": {
-            "sha256": "2f56cd9ad5c37e6ab96bd42c7064ee96dd35c3d4b76b041544c0dc0e9e9e993c"
+            "sha256": "08479dd5a8222623759bbf56781e1ee4319ffba38cccba31a986523a24482f62"
         },
         "strg/spunq3-user-svn": {
-            "sha256": "00764b8284c61e6e30a2e6efcf794c0a98b2fb04ec4fdc530933bdb05f078fd9"
+            "sha256": "221b09d30bcc00dc0060fdef65d41e44db54b1092c955a87c74aa22b7bd16ad3"
         },
         "strg/spunq3-varnish": {
-            "sha256": "3ac9e71586b245e92d8e1b4128803b88b63a10ad9691044103f0fe3c2a1af12a"
+            "sha256": "864e7105b26d3b4099f6693415213ceff3c5c1a32186c452b2e7f114a7e76dd2"
         },
         "strg/spunq3-xml": {
-            "sha256": "e8fc38e828a28fa828a659e3c9e36feb12043bf09f0e50994015878473635830"
+            "sha256": "f047fa61c210a06581a0769aedbfb562c15f8737d3ee22ee3f99ba8060da7fe8"
         },
         "strg/spunq3-yui": {
-            "sha256": "718d690c2dfdfcd407987711e6e03ca6db28bfbd5bd7a93c83eb8e328bb5b0dc"
+            "sha256": "877fb049dfb04365f440f71e0b87bd1f7a55ce4072943cf6b550e828f94df4d8"
         },
         "strgat/swagger-codegenerator-bundle": {
-            "sha256": "0b36642be3a86fabed51de251ec85ffb9b971fdb6502a1af368c26f75de23cac"
+            "sha256": "76fcde200eedf2b2a5ec7f0479263e7c4461ae7620cf58dfdf10640b51bf986e"
         }
     },
     "includes": {
-        "include/all$219c906a135381b0b7233a168adee07f64d630a5.json": {
-            "sha1": "219c906a135381b0b7233a168adee07f64d630a5"
+        "include/all$b7ae3789a5a86145e70a7bb74a2a43d73c99581e.json": {
+            "sha1": "b7ae3789a5a86145e70a7bb74a2a43d73c99581e"
         }
     },
     "metadata-url": "/satis-registry/output/p2/%package%.json",
