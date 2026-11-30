@@ -114,12 +114,12 @@
             "sha256": "718d690c2dfdfcd407987711e6e03ca6db28bfbd5bd7a93c83eb8e328bb5b0dc"
         },
         "strgat/swagger-codegenerator-bundle": {
-            "sha256": "2846f404500ebd4aa25881b6f31dbe9751702d8600fbbb1437d53904f1e7469c"
+            "sha256": "0b36642be3a86fabed51de251ec85ffb9b971fdb6502a1af368c26f75de23cac"
         }
     },
     "includes": {
-        "include/all$d41cfd501bfd9c281e88e54c880d9464c91e5c21.json": {
-            "sha1": "d41cfd501bfd9c281e88e54c880d9464c91e5c21"
+        "include/all$219c906a135381b0b7233a168adee07f64d630a5.json": {
+            "sha1": "219c906a135381b0b7233a168adee07f64d630a5"
         }
     },
     "metadata-url": "/satis-registry/output/p2/%package%.json",
