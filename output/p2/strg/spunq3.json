@@ -1563,6 +1563,30 @@
             },
             {
                 "name": "strg/spunq3",
+                "version": "4.3.4",
+                "version_normalized": "4.3.4.0",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:strg-at/spunq3.git",
+                    "reference": "4d06066225e3a201c9f117cd4aef5eeaad258cc3"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/strg-at/spunq3/zipball/4d06066225e3a201c9f117cd4aef5eeaad258cc3",
+                    "reference": "4d06066225e3a201c9f117cd4aef5eeaad258cc3",
+                    "shasum": ""
+                },
+                "time": "2026-12-01T08:50:55+00:00",
+                "type": "spunq3-core",
+                "support": {
+                    "source": "https://github.com/strg-at/spunq3/tree/4.3.4",
+                    "issues": "https://github.com/strg-at/spunq3/issues"
+                },
+                "published-time": "2026-12-07T06:54:24+00:00",
+                "uid": 72
+            },
+            {
+                "name": "strg/spunq3",
                 "version": "5.0.0",
                 "version_normalized": "5.0.0.0",
                 "source": {
@@ -1583,7 +1607,7 @@
                     "issues": "https://github.com/strg-at/spunq3/issues"
                 },
                 "published-time": "2026-11-16T06:58:32+00:00",
-                "uid": 72
+                "uid": 73
             }
         ]
     }

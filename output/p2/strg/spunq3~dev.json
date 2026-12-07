@@ -23,7 +23,7 @@
                     "issues": "https://github.com/strg-at/spunq3/issues"
                 },
                 "published-time": "2026-11-16T06:58:32+00:00",
-                "uid": 73
+                "uid": 74
             },
             {
                 "name": "strg/spunq3",
@@ -47,30 +47,6 @@
                     "issues": "https://github.com/strg-at/spunq3/issues"
                 },
                 "published-time": "2026-11-16T06:58:32+00:00",
-                "uid": 74
-            },
-            {
-                "name": "strg/spunq3",
-                "version": "dev-feature/INTINF-14997-error-log-fixes",
-                "version_normalized": "dev-feature/INTINF-14997-error-log-fixes",
-                "source": {
-                    "type": "git",
-                    "url": "git@github.com:strg-at/spunq3.git",
-                    "reference": "2fe537a2445f9b722b22d81c571011da47cc0f5b"
-                },
-                "dist": {
-                    "type": "zip",
-                    "url": "https://api.github.com/repos/strg-at/spunq3/zipball/2fe537a2445f9b722b22d81c571011da47cc0f5b",
-                    "reference": "2fe537a2445f9b722b22d81c571011da47cc0f5b",
-                    "shasum": ""
-                },
-                "time": "2026-11-30T12:55:52+00:00",
-                "type": "spunq3-core",
-                "support": {
-                    "source": "https://github.com/strg-at/spunq3/tree/feature/INTINF-14997-error-log-fixes",
-                    "issues": "https://github.com/strg-at/spunq3/issues"
-                },
-                "published-time": "2026-11-30T13:36:54+00:00",
                 "uid": 75
             },
             {
@@ -345,21 +321,21 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:strg-at/spunq3.git",
-                    "reference": "123cc6802a79c2ac3a78a44400c38fd8766cb049"
+                    "reference": "b16e03f3d0eafc7a72dcdaea9d0940f2f76577cb"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/strg-at/spunq3/zipball/123cc6802a79c2ac3a78a44400c38fd8766cb049",
-                    "reference": "123cc6802a79c2ac3a78a44400c38fd8766cb049",
+                    "url": "https://api.github.com/repos/strg-at/spunq3/zipball/b16e03f3d0eafc7a72dcdaea9d0940f2f76577cb",
+                    "reference": "b16e03f3d0eafc7a72dcdaea9d0940f2f76577cb",
                     "shasum": ""
                 },
-                "time": "2026-10-12T11:26:47+00:00",
+                "time": "2026-12-01T08:53:32+00:00",
                 "type": "spunq3-core",
                 "support": {
-                    "source": "https://github.com/strg-at/spunq3/tree/4.3.3",
+                    "source": "https://github.com/strg-at/spunq3/tree/support/4.x",
                     "issues": "https://github.com/strg-at/spunq3/issues"
                 },
-                "published-time": "2026-11-16T06:58:32+00:00",
+                "published-time": "2026-12-07T06:54:24+00:00",
                 "uid": 87
             }
         ]
