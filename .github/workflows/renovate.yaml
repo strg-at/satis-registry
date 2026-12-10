@@ -31,7 +31,7 @@ concurrency:
 
 jobs:
   renovate:
-    uses: strg-at/github-workflows/.github/workflows/run-renovate.yaml@2e66ca2c6dd6145d4791e14355867b146487392e # v2.6.0
+    uses: strg-at/github-workflows/.github/workflows/run-renovate.yaml@20c7089ec63858479cb466eba140a42439b0ee3a # v2.6.1
     with:
       runner: '["ubuntu-latest"]'
       configuration-file: .github/renovate-bot.json5
