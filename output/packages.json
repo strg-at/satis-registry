@@ -54,7 +54,7 @@
             "sha256": "ea90c10fded4efae2fdf13081c58cf60eb554cbfa15ef36b626bb8988ad1b6b1"
         },
         "strg/spunq3-lucene": {
-            "sha256": "cc5e04e031d0792596040a46621ca9293b350e22bf589efa6c3b057e4ad731a5"
+            "sha256": "373b331d8bf4a7c084a223cabf398decc490977a85ab45b4101ff6fd11cdf9d7"
         },
         "strg/spunq3-magic-methods": {
             "sha256": "69967c00f8f0d80d65e2ce1218a7de6e78a638d5288ddb4b03fcb75b0ca5aae9"
@@ -118,8 +118,8 @@
         }
     },
     "includes": {
-        "include/all$06e4e4ef27f2691e7657c11233fb02d66089911a.json": {
-            "sha1": "06e4e4ef27f2691e7657c11233fb02d66089911a"
+        "include/all$a991cccaed9c781dcd4741a422331900d8534f7d.json": {
+            "sha1": "a991cccaed9c781dcd4741a422331900d8534f7d"
         }
     },
     "metadata-url": "/satis-registry/output/p2/%package%.json",

@@ -107,25 +107,25 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:strg-at/spunq3-lucene.git",
-                    "reference": "acff3f4e93fd8f67756871b64fe0948318aba4de"
+                    "reference": "0f3226273105d7431051a045a26dc0c436c247ff"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/strg-at/spunq3-lucene/zipball/acff3f4e93fd8f67756871b64fe0948318aba4de",
-                    "reference": "acff3f4e93fd8f67756871b64fe0948318aba4de",
+                    "url": "https://api.github.com/repos/strg-at/spunq3-lucene/zipball/0f3226273105d7431051a045a26dc0c436c247ff",
+                    "reference": "0f3226273105d7431051a045a26dc0c436c247ff",
                     "shasum": ""
                 },
                 "require": {
                     "php": ">=7.4"
                 },
-                "time": "2026-12-07T01:26:29+00:00",
+                "time": "2026-12-11T01:32:58+00:00",
                 "default-branch": true,
                 "type": "spunq3-module",
                 "support": {
                     "source": "https://github.com/strg-at/spunq3-lucene/tree/main",
                     "issues": "https://github.com/strg-at/spunq3-lucene/issues"
                 },
-                "published-time": "2026-12-07T06:54:24+00:00",
+                "published-time": "2026-12-14T07:03:28+00:00",
                 "uid": 203
             },
             {
@@ -135,24 +135,24 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:strg-at/spunq3-lucene.git",
-                    "reference": "a687cbbd31657b2547a4b1de44cc93f87f61975e"
+                    "reference": "96e1740695826746fe82d73a628419111ef9c01c"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/strg-at/spunq3-lucene/zipball/a687cbbd31657b2547a4b1de44cc93f87f61975e",
-                    "reference": "a687cbbd31657b2547a4b1de44cc93f87f61975e",
+                    "url": "https://api.github.com/repos/strg-at/spunq3-lucene/zipball/96e1740695826746fe82d73a628419111ef9c01c",
+                    "reference": "96e1740695826746fe82d73a628419111ef9c01c",
                     "shasum": ""
                 },
                 "require": {
                     "php": "8.6.0"
                 },
-                "time": "2026-12-07T01:26:58+00:00",
+                "time": "2026-12-11T01:34:43+00:00",
                 "type": "spunq3-module",
                 "support": {
                     "source": "https://github.com/strg-at/spunq3-lucene/tree/renovate/pin-dependencies",
                     "issues": "https://github.com/strg-at/spunq3-lucene/issues"
                 },
-                "published-time": "2026-12-07T06:54:24+00:00",
+                "published-time": "2026-12-14T07:03:28+00:00",
                 "uid": 204
             },
             {
